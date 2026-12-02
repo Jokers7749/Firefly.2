@@ -25,10 +25,10 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "Email",
 			icon: "fa7-solid:envelope",
-			url: "2213220197@qq.com",
+			url: "mailto:2213220197@qq.com",
 			showName: false,
 		},
-		{
+		/*{
 			name: "RSS",
 			icon: "fa7-solid:rss",
 			url: "/rss/",
@@ -39,6 +39,6 @@ export const profileConfig: ProfileConfig = {
 			icon: "fa7-solid:atom",
 			url: "/atom/",
 			showName: false,
-		},
+		},*/
 	],
 };
